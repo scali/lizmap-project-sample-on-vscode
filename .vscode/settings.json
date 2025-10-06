@@ -1,0 +1,9 @@
+{
+    "terminal.integrated.env.linux": 
+    {  
+        "HOST": "<lizmap-ftp-host>",
+        "PORT": "21",
+        "USER": "<lizmap-ftp-user>",
+        "LIZMAP_WEB_ROOT": "<lizmap-web-root-url>",
+    },
+}
